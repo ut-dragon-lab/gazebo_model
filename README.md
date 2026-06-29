@@ -2,6 +2,8 @@
 
 An attempt to store large environmental meshes in git submodules.
 
+Another good way might be the Git Large File Storage (LFS). Other people can try this one.
+
 Note: this repo should be put under aerial_robot_simulation/gazebo_model, may nameed as model/.
 
 So the repo structure is like this:
